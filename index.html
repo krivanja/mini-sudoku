@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Sudoku 6x6</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Mini Sudoku 6×6</h1>
+    <div class="controls">
+      <label>
+        Difficulty:
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+      <button id="newGameBtn">New Game</button>
+      <button id="resetBtn" disabled>Reset</button>
+      <button id="checkBtn" disabled>Check</button>
+      <button id="hintBtn" disabled>Hint</button>
+      <button id="solveBtn" disabled>Solve</button>
+      <label class="notes-toggle">
+        <input type="checkbox" id="notesMode" />
+        Notes Mode
+      </label>
+      <span class="timer" id="timer">00:00</span>
+    </div>
+  </header>
+
+  <main>
+    <div id="board" class="board" aria-label="Mini Sudoku board" role="grid"></div>
+    <div class="number-pad" id="numberPad" aria-label="Number pad">
+      <button data-num="1">1</button>
+      <button data-num="2">2</button>
+      <button data-num="3">3</button>
+      <button data-num="4">4</button>
+      <button data-num="5">5</button>
+      <button data-num="6">6</button>
+      <button data-action="erase" class="erase">Erase</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      Mini Sudoku (6×6). Fill digits 1–6 so each row, column, and each 2×3 box contains all digits without repetition.
+    </p>
+    <p>
+      Notes Mode lets you store multiple candidate digits in a cell. Toggle off to place a final digit.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
